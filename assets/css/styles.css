@@ -1,0 +1,105 @@
+/* ---------- Ajustes responsivos y utilidades adicionales ---------- */
+
+/* Contenedor principal: evitar que el contenido toque los bordes en móviles */
+.container-responsive {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* Mejora visual de tarjetas en móvil: menos sombra y padding adaptativo */
+@media (max-width: 640px) {
+  .card-elevated {
+    box-shadow: 0 10px 24px rgba(2, 6, 23, 0.7);
+    padding: 0.75rem;
+    border-radius: 12px;
+  }
+
+  /* Formularios y botones: ocupar todo el ancho en móvil */
+  input, textarea, select, .btn {
+    width: 100%;
+  }
+
+  /* Botones redondeados y tamaño táctil */
+  .btn {
+    padding: 0.75rem 1rem;
+    font-size: 0.95rem;
+    border-radius: 10px;
+  }
+
+  /* Temporizador: fuente más compacta */
+  #timer {
+    font-size: 1.05rem;
+  }
+}
+
+/* Navbar móvil: menú deslizante simple (se usa con clase hidden-toggle en JS) */
+#mobile-menu {
+  transition: max-height 260ms ease, opacity 180ms ease;
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+}
+#mobile-menu.open {
+  max-height: 600px; /* suficiente para contener enlaces; ajusta si necesitas más */
+  opacity: 1;
+}
+
+/* Botón hamburguesa: foco y hit-area */
+#nav-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  width: 40px;
+  height: 40px;
+}
+#nav-toggle:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.15);
+  border-radius: 8px;
+}
+
+/* Tabla: en móvil, tarjetas alternativas (visual) */
+.table-responsive-card {
+  display: none;
+}
+@media (max-width: 640px) {
+  .overflow-x-auto.table-wrapper {
+    margin-left: -1rem;
+    margin-right: -1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  /* si deseas mostrar filas como tarjetas (opt-in) */
+  .table-responsive-card {
+    display: block;
+  }
+}
+
+/* Inputs y textareas: evitar que se rompan el layout */
+input[type="text"], input[type="number"], textarea, select {
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* Pequeños refinamientos para la previsualización y opciones */
+#options button {
+  transition: box-shadow 120ms ease, transform 120ms ease;
+}
+#options button:active {
+  transform: translateY(1px);
+}
+
+/* Utilities accesibilidad visual */
+.sr-only {
+  position: absolute !important;
+  height: 1px; width: 1px;
+  overflow: hidden; clip: rect(1px,1px,1px,1px);
+  white-space: nowrap;
+}
+
+/* Smooth entry delayed variants (útil para listas) */
+.section-fade-in.delay-100 { animation-delay: 0.1s; }
+.section-fade-in.delay-200 { animation-delay: 0.2s; }
+.section-fade-in.delay-300 { animation-delay: 0.3s; }

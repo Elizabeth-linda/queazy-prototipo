@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Arquitectura del Sistema - QU-EAZY</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Estilos propios del proyecto -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body class="min-h-screen bg-slate-950 text-slate-100">
+    <div class="relative overflow-hidden">
+        <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,_#4f46e5_0,_#020617_55%)] opacity-90"></div>
+
+        <div class="relative z-10">
+
+            <!-- Navbar -->
+            <header class="border-b border-white/10 bg-slate-950/40 backdrop-blur">
+                <nav class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+
+                    <!-- Logo -->
+                    <div class="flex items-center gap-2">
+                        <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-indigo-500 shadow-md shadow-indigo-500/40 text-white font-bold text-lg">Q</span>
+                        <div class="leading-tight">
+                            <span class="block font-semibold tracking-tight text-sm md:text-base">QU-EAZY</span>
+                            <span class="block text-[11px] text-slate-300">Quiz Management & Performance Tracking</span>
+                        </div>
+                    </div>
+
+                    <!-- Menú -->
+                    <div class="hidden sm:flex gap-5 text-[11px] font-medium text-slate-200">
+                        <a href="../index.html" class="hover:text-white/90">Inicio</a>
+                        <a href="registro.html" class="hover:text-white/90">Registro</a>
+                        <a href="dashboard-docente.html" class="hover:text-white/90">Panel docente</a>
+                        <a href="dashboard-estudiante.html" class="hover:text-white/90">Panel estudiante</a>
+                        <span class="pb-0.5 border-b border-indigo-400 text-indigo-100">Arquitectura</span>
+                    </div>
+                </nav>
+            </header>
+
+            <!-- Contenido -->
+            <main class="max-w-6xl mx-auto px-4 py-10 pb-20">
+
+                <h1 class="text-2xl md:text-3xl font-bold mb-3">
+                    Arquitectura General del Sistema QU-EAZY
+                </h1>
+
+                <p class="text-sm md:text-[15px] text-slate-300 max-w-3xl mb-8">
+                    Este diagrama representa la arquitectura descrita en el artículo 
+                    “QU-EAZY: A Web Application for Automated Quiz Management and Student Performance Tracking”.
+                    Se muestra cómo interactúan el frontend, backend, APIs y la base de datos en la nube.
+                    Es una <strong>maqueta estructural</strong>, no funcional.
+                </p>
+
+                <!-- DIAGRAMA -->
+                <section class="bg-slate-900/60 border border-white/10 rounded-2xl p-8 shadow-xl shadow-indigo-900/30 backdrop-blur-sm">
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                        <!-- DESCRIPCIÓN GENERAL -->
+                        <div class="md:col-span-3 text-center mb-6">
+                            <p class="uppercase text-[11px] text-indigo-300 tracking-wider mb-2">
+                                Vista estructural del sistema
+                            </p>
+                        </div>
+
+                        <!-- FRONTEND -->
+                        <div class="space-y-3 bg-slate-950/60 border border-slate-800 rounded-2xl p-5
+                                    hover:border-indigo-400/70 hover:shadow-lg hover:shadow-indigo-900/40
+                                    transition-all duration-200">
+                            <h3 class="text-sm font-semibold text-indigo-300">Frontend</h3>
+                            <ul class="text-[12px] text-slate-300 space-y-1">
+                                <li>• PHP + HTML + CSS + JavaScript</li>
+                                <li>• Plantillas dinámicas</li>
+                                <li>• Validaciones básicas</li>
+                                <li>• Interfaz Docente/Estudiante</li>
+                                <li>• Maquetación responsiva</li>
+                            </ul>
+                            <p class="text-[11px] text-indigo-300/70">
+                                Hospedado en: <span class="text-slate-200">Hostinger</span>
+                            </p>
+                        </div>
+
+                        <!-- API / BACKEND -->
+                        <div class="space-y-3 bg-slate-950/60 border border-slate-800 rounded-2xl p-5
+                                    hover:border-indigo-400/70 hover:shadow-lg hover:shadow-indigo-900/40
+                                    transition-all duration-200">
+                            <h3 class="text-sm font-semibold text-indigo-300">Backend / API</h3>
+                            <ul class="text-[12px] text-slate-300 space-y-1">
+                                <li>• Python – Django REST Framework</li>
+                                <li>• Endpoints para creación y gestión de quizzes</li>
+                                <li>• Control de usuarios y roles</li>
+                                <li>• Generación de reportes</li>
+                                <li>• Validaciones del lado del servidor</li>
+                            </ul>
+                            <p class="text-[11px] text-indigo-300/70">
+                                Deploy en: <span class="text-slate-200">Render</span>
+                            </p>
+                        </div>
+
+                        <!-- BASE DE DATOS -->
+                        <div class="space-y-3 bg-slate-950/60 border border-slate-800 rounded-2xl p-5
+                                    hover:border-indigo-400/70 hover:shadow-lg hover:shadow-indigo-900/40
+                                    transition-all duration-200">
+                            <h3 class="text-sm font-semibold text-indigo-300">Base de datos</h3>
+                            <ul class="text-[12px] text-slate-300 space-y-1">
+                                <li>• PostgreSQL en la nube</li>
+                                <li>• Tabla de quizzes</li>
+                                <li>• Tabla de usuarios</li>
+                                <li>• Tabla de respuestas</li>
+                                <li>• Tabla de rendimiento</li>
+                            </ul>
+                            <p class="text-[11px] text-indigo-300/70">
+                                Acceso mediante API REST
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Flechas -->
+                    <div class="text-center mt-10 text-[12px] text-slate-400">
+                        <p>Frontend ⇄ API REST ⇄ Base de datos</p>
+                        <p class="text-[10px] mt-1">Comunicación segura via JSON</p>
+                    </div>
+
+                </section>
+
+                <!-- Nota -->
+                <section class="mt-6 text-[11px] text-slate-400 text-center">
+                    Este diagrama es completamente visual y cumple con los requerimientos de diseño estructural solicitados.
+                </section>
+
+            </main>
+
+            <footer class="pb-6 text-center text-[11px] text-slate-500">
+                Arquitectura del sistema QU-EAZY — Prototipo académico
+            </footer>
+
+        </div>
+    </div>
+
+    <!-- JS del proyecto -->
+    <script src="../assets/js/ui.js"></script>
+</body>
+</html>

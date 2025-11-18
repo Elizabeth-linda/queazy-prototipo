@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Analítica - Quiz 2: Evaluación formativa</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100">
+
+<div class="relative overflow-hidden">
+    <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,_#4f46e5_0,_#020617_55%)] opacity-90"></div>
+
+    <div class="relative z-10">
+
+        <!-- Navbar -->
+        <header class="border-b border-white/10 bg-slate-950/40 backdrop-blur">
+            <nav class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+
+                <!-- Logo -->
+                <div class="flex items-center gap-2">
+                    <a href="../index.html" class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-indigo-500 shadow-md shadow-indigo-500/40 text-white font-bold text-lg">Q</a>
+                    <div class="leading-tight">
+                        <span class="block font-semibold tracking-tight text-sm md:text-base">QU-EAZY</span>
+                        <span class="block text-[11px] text-slate-300">Quiz Management & Performance Tracking</span>
+                    </div>
+                </div>
+
+                <!-- Menú -->
+                <div class="hidden sm:flex gap-5 text-[11px] font-medium text-slate-200">
+                    <a href="../index.html" class="hover:text-white/90">Inicio</a>
+                    <a href="dashboard-docente.html" class="hover:text-white/90">Panel docente</a>
+                    <span class="pb-0.5 border-b border-indigo-400 text-indigo-100">Analítica — Fundamentos</span>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Contenido principal -->
+        <main class="max-w-6xl mx-auto px-4 py-10 pb-16">
+
+            <!-- Encabezado -->
+            <section class="mb-8">
+                <p class="text-[11px] uppercase tracking-[0.25em] text-indigo-200/80 mb-2">Vista del docente · Analítica</p>
+                <h1 class="text-2xl md:text-3xl font-bold leading-snug mb-2">Analítica — Quiz 2: Evaluación formativa</h1>
+                <p class="text-sm md:text-[15px] text-slate-200/90 max-w-3xl">
+                    Métricas y distribución de resultados del quiz "Evaluación formativa". Datos simulados para maqueta.
+                </p>
+            </section>
+
+            <!-- GRID PRINCIPAL -->
+            <section class="grid lg:grid-cols-[1.1fr,0.9fr] gap-7 items-start">
+
+                <!-- Columna izquierda -->
+                <div class="space-y-6">
+
+                    <div class="grid sm:grid-cols-3 gap-3 text-[12px]">
+                        <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-4">
+                            <p class="text-[11px] text-slate-400 mb-1">Participación</p>
+                            <p class="text-2xl font-semibold text-slate-50">92%</p>
+                            <p class="text-[11px] text-slate-500 mt-1">Estudiantes que intentaron</p>
+                        </div>
+                        <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-4">
+                            <p class="text-[11px] text-slate-400 mb-1">Promedio</p>
+                            <p class="text-2xl font-semibold text-slate-50">85%</p>
+                            <p class="text-[11px] text-slate-500 mt-1">Nota media</p>
+                        </div>
+                        <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-4">
+                            <p class="text-[11px] text-slate-400 mb-1">Intentos</p>
+                            <p class="text-2xl font-semibold text-slate-50">45</p>
+                            <p class="text-[11px] text-slate-500 mt-1">Envios registrados</p>
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-5">
+                        <div class="flex items-center justify-between mb-2">
+                            <p class="text-[11px] text-slate-300 font-semibold">Distribución de calificaciones</p>
+                            <span class="text-[10px] text-slate-500">Ilustrativo</span>
+                        </div>
+
+                        <div class="flex items-end gap-2 h-32 mt-3">
+                            <div class="flex-1 rounded-t-md bg-rose-400/80" style="height:18%;"></div>
+                            <div class="flex-1 rounded-t-md bg-amber-400/80" style="height:35%;"></div>
+                            <div class="flex-1 rounded-t-md bg-sky-400/80" style="height:60%;"></div>
+                            <div class="flex-1 rounded-t-md bg-emerald-400/80" style="height:85%;"></div>
+                        </div>
+
+                        <div class="flex justify-between text-[10px] text-slate-400 mt-2">
+                            <span>&lt;60</span>
+                            <span>60–69</span>
+                            <span>70–79</span>
+                            <span>80–100</span>
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-5 text-[12px]">
+                        <p class="text-[11px] uppercase text-slate-400 mb-2">Insights (maqueta)</p>
+                        <ul class="list-disc list-inside text-slate-300 space-y-1">
+                            <li>Buen desempeño general en preguntas conceptuales.</li>
+                            <li>Preguntas de opción múltiple con mayor dispersión.</li>
+                            <li>Sugerir actividades de refuerzo para el 12% con rendimiento bajo.</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <!-- Columna derecha -->
+                <div class="space-y-6">
+
+                    <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-5">
+                        <div class="flex items-center justify-between mb-2">
+                            <p class="text-[11px] text-slate-300 font-semibold">Resumen por estudiante</p>
+                            <span class="text-[10px] text-slate-500">Ficticio</span>
+                        </div>
+
+                        <div class="overflow-x-auto">
+                            <table class="min-w-full text-left text-[11px]">
+                                <thead class="bg-slate-900">
+                                    <tr class="text-slate-400">
+                                        <th class="px-3 py-2 font-medium">Estudiante</th>
+                                        <th class="px-3 py-2 font-medium">Intentos</th>
+                                        <th class="px-3 py-2 font-medium">Mejor nota</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-800">
+                                    <tr><td class="px-3 py-2">Ana Torres</td><td class="px-3 py-2">1</td><td class="px-3 py-2">95%</td></tr>
+                                    <tr><td class="px-3 py-2">Luis García</td><td class="px-3 py-2">2</td><td class="px-3 py-2">78%</td></tr>
+                                    <tr><td class="px-3 py-2">María López</td><td class="px-3 py-2">1</td><td class="px-3 py-2">58%</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <button class="mt-4 inline-flex items-center justify-center px-4 py-2 rounded-full bg-indigo-500 text-[11px] font-semibold text-white hover:bg-indigo-400 active:scale-[0.98] transition" data-action="export-analytics">
+                            Exportar analítica 
+                        </button>
+                    </div>
+
+                </div>
+
+            </section>
+        </main>
+
+        <footer class="pb-6 text-center text-[11px] text-slate-500">
+            Analítica — Quiz 2: Evaluación formativa.
+        </footer>
+
+    </div>
+</div>
+
+<!-- Toast global -->
+<div id="app-toast" class="fixed bottom-4 right-4 z-50 hidden opacity-0 translate-y-3 transition-all duration-200 max-w-xs rounded-2xl bg-slate-900/95 border border-slate-700 px-4 py-3 shadow-xl text-[12px] text-slate-100">
+    <p id="app-toast-title" class="font-semibold mb-0.5">Acción simulada</p>
+    <p id="app-toast-message" class="text-slate-300"></p>
+</div>
+
+<script src="../assets/js/ui.js"></script>
+</body>
+</html>

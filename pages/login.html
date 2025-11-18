@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Acceso a la plataforma - QU-EAZY</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind CSS por CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Estilos propios del proyecto -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100">
+
+    <!-- Fondo con gradiente -->
+    <div class="relative overflow-hidden">
+        <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,_#4f46e5_0,_#020617_55%)] opacity-90"></div>
+
+        <div class="relative z-10">
+            <!-- Navbar -->
+            <header class="border-b border-white/10 bg-slate-950/40 backdrop-blur">
+                <nav class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
+
+                    <!-- Logo -->
+                    <div class="flex items-center gap-2">
+                        <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-indigo-500 shadow-md shadow-indigo-500/40 text-white font-bold text-lg">
+                            Q
+                        </span>
+                        <div class="leading-tight">
+                            <span class="block font-semibold tracking-tight text-sm md:text-base">QU-EAZY</span>
+                            <span class="block text-[11px] text-slate-300">
+                                Quiz Management & Performance Tracking
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Menú -->
+                    <div class="hidden sm:flex gap-5 text-[11px] font-medium text-slate-200">
+                        <a href="../index.html" class="hover:text-white/90">Inicio</a>
+                        <a href="registro.html" class="hover:text-white/90">Registro</a>
+                    </div>
+                </nav>
+            </header>
+
+            <!-- Contenido principal -->
+            <main class="max-w-5xl mx-auto px-4 py-10">
+                <div class="grid lg:grid-cols-[1.1fr,0.9fr] gap-10 items-center">
+
+                    <!-- Texto explicativo -->
+                    <section>
+                        <p class="text-[11px] uppercase tracking-[0.25em] text-indigo-200/80 mb-3">
+                            Acceso · Maqueta visual
+                        </p>
+
+                        <h1 class="text-2xl md:text-3xl font-bold leading-snug mb-3">
+                            Inicia sesión en QU-EAZY
+                        </h1>
+
+                        <p class="text-sm md:text-[15px] text-slate-200/90 mb-4 max-w-lg">
+                            Esta pantalla representa el módulo de <strong>inicio de sesión</strong>
+                            asociado al sistema QU-EAZY, donde docentes y estudiantes ingresan a sus paneles.
+                        </p>
+
+                        <p class="text-[12px] text-slate-300 mb-2">
+                            En la implementación real, estas credenciales se validarían contra la base de datos
+                            y se asignaría una sesión según el rol del usuario.
+                        </p>
+
+                        <p class="text-[11px] text-slate-400">
+                            En este prototipo únicamente se simula la validación del formulario
+                            y se notifica la acción mediante un mensaje emergente (toast).
+                        </p>
+                    </section>
+
+                    <!-- Tarjeta de login -->
+                    <section>
+                        <div class="bg-slate-900/80 border border-slate-800 rounded-2xl shadow-2xl shadow-indigo-900/40 p-6 md:p-7">
+                            <h2 class="text-sm font-semibold text-slate-50 mb-4">
+                                Iniciar sesión
+                            </h2>
+
+                            <form id="loginForm" class="space-y-4 text-[13px]" novalidate>
+
+                                <!-- Correo -->
+                                <div>
+                                    <label class="block text-slate-200 mb-1">Correo institucional</label>
+                                    <input
+                                        id="login-correo"
+                                        type="email"
+                                        placeholder="usuario@institucion.edu"
+                                        required
+                                        class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-slate-100
+                                               focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                                    >
+                                    <p id="error-login-correo" class="hidden text-[11px] mt-1"></p>
+                                </div>
+
+                                <!-- Contraseña -->
+                                <div>
+                                    <label class="block text-slate-200 mb-1">Contraseña</label>
+                                    <input
+                                        id="login-pass"
+                                        type="password"
+                                        required
+                                        minlength="6"
+                                        class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-slate-100
+                                               focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                                    >
+                                    <p id="error-login-pass" class="hidden text-[11px] mt-1"></p>
+                                </div>
+
+                                <!-- Rol -->
+                                <div>
+                                    <label class="block text-slate-200 mb-1">Rol</label>
+                                    <select
+                                        id="login-rol"
+                                        required
+                                        class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-slate-100
+                                               focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                                    >
+                                        <option value="" disabled selected>Seleccione su rol</option>
+                                        <option>Docente</option>
+                                        <option>Estudiante</option>
+                                    </select>
+                                    <p id="error-login-rol" class="hidden text-[11px] mt-1"></p>
+                                </div>
+
+                                <!-- Recordarme -->
+                                <div class="flex items-center justify-between text-[11px] text-slate-300">
+                                    <label class="inline-flex items-center gap-2 cursor-pointer">
+                                        <input
+                                            id="login-remember"
+                                            type="checkbox"
+                                            class="h-3.5 w-3.5 rounded border-slate-600 bg-slate-900 text-indigo-500"
+                                        >
+                                        <span>Recordar este dispositivo (maqueta)</span>
+                                    </label>
+                                </div>
+
+                                <!-- Botón -->
+                                <button
+                                    type="submit"
+                                    class="w-full py-2.5 rounded-full bg-indigo-500 text-sm font-semibold text-white
+                                           shadow-lg shadow-indigo-500/30 hover:bg-indigo-400 active:scale-[0.98] transition">
+                                    Acceder a la plataforma (maqueta)
+                                </button>
+
+                                <p class="text-[10px] text-slate-500 mt-2 text-center">
+                                    Este inicio de sesión es demostrativo; no hay autenticación real.
+                                </p>
+                            </form>
+                        </div>
+                    </section>
+                </div>
+            </main>
+
+            <footer class="pb-6 text-center text-[11px] text-slate-500">
+                Módulo de acceso basado en QU-EAZY — Prototipo visual sin backend.
+            </footer>
+        </div>
+    </div>
+
+    <!-- Toast global de notificación -->
+    <div id="app-toast"
+         class="fixed bottom-4 right-4 z-50 hidden opacity-0 translate-y-3 transition-all duration-200 max-w-xs rounded-2xl bg-slate-900/95 border border-slate-700 px-4 py-3 shadow-xl shadow-black/40 text-[12px] text-slate-100">
+        <p id="app-toast-title" class="font-semibold mb-0.5">Acción simulada</p>
+        <p id="app-toast-message" class="text-slate-300"></p>
+    </div>
+
+    <!-- JS del proyecto -->
+    <script src="../assets/js/ui.js"></script>
+    <script src="../assets/js/validaciones-login.js"></script>
+</body>
+</html>

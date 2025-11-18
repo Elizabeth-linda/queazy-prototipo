@@ -1,0 +1,66 @@
+<!-- File: quiz-iniciado.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Quiz iniciado — QU-EAZY</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100 flex items-center justify-center">
+<div class="w-full max-w-3xl p-6">
+<div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-6 shadow-lg">
+<div class="flex items-center justify-between mb-4">
+<div>
+<h1 class="text-xl font-semibold">Quiz: <span id="quiz-title-text">Introducción a IA</span></h1>
+<p class="text-sm text-slate-400">Sección: EDU101 · Tiempo asignado: <span id="quiz-time-text">30 min</span></p>
+</div>
+<div class="text-right">
+<div class="text-xs text-slate-400">Tiempo restante</div>
+<div id="timer" class="text-lg font-mono font-semibold">30:00</div>
+</div>
+</div>
+
+
+<div class="rounded-lg bg-slate-800 border border-slate-700 p-4 mb-4">
+<div class="flex items-center justify-between mb-2">
+<div class="text-sm text-slate-300">Pregunta</div>
+<div class="text-xs text-slate-400">Progreso: <span id="progress">0/10</span></div>
+</div>
+
+
+<div class="mb-3">
+<div id="question-text" class="text-slate-100 font-medium text-lg">Has iniciado el quiz. Presiona "Comenzar" para ver la primera pregunta.</div>
+</div>
+
+
+<div id="options" class="space-y-2" aria-live="polite">
+<!-- opciones aparecerán aquí para opción múltiple / V/F / abierta -->
+</div>
+</div>
+
+
+<div class="flex items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<button id="btn-start" class="px-4 py-2 rounded-lg bg-indigo-500 hover:bg-indigo-600 text-white font-semibold">Comenzar</button>
+<button id="btn-next" class="px-4 py-2 rounded-lg bg-slate-700 hover:bg-slate-600 text-white font-semibold hidden">Siguiente</button>
+<button id="btn-finish" class="ml-2 px-4 py-2 rounded-lg bg-rose-600 hover:bg-rose-700 text-white font-semibold hidden">Terminar</button>
+</div>
+
+
+<div class="text-sm text-slate-400">Estado: <span id="status">Preparado</span></div>
+</div>
+
+
+<div class="mt-4 text-[13px] text-slate-400">
+<p class="mb-1">Instrucciones: responde según el tipo de pregunta.</p>
+</div>
+</div>
+</div>
+
+
+<!-- JS separado -->
+<script src="../assets/js/quiz-iniciado.js"></script>
+</body>
+</html>

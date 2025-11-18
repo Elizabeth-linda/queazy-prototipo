@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>QU-EAZY - Quiz Management & Performance Tracking</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind CSS por CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Estilos adicionales del proyecto -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100">
+
+    <!-- Capa de fondo con gradiente -->
+    <div class="relative overflow-hidden">
+        <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,_#4f46e5_0,_#020617_55%)] opacity-90"></div>
+
+        <!-- Contenido -->
+        <div class="relative z-10">
+            <!-- Navbar -->
+            <header class="border-b border-white/10 bg-slate-950/40 backdrop-blur">
+                <nav class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+                    
+                    <!-- Logo -->
+                    <div class="flex items-center gap-2">
+                        <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-indigo-500 shadow-md shadow-indigo-500/40 text-white font-bold text-lg">
+                            Q
+                        </span>
+                        <div class="leading-tight">
+                            <span class="block font-semibold tracking-tight text-sm md:text-base">QU-EAZY</span>
+                            <span class="block text-[11px] text-slate-300">
+                                Quiz Management & Performance Tracking
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Menú profesional -->
+                    <div class="hidden sm:flex gap-5 text-[11px] font-medium text-slate-200">
+
+                        <span class="pb-0.5 border-b border-indigo-400 text-indigo-100">
+                            Inicio
+                        </span>
+
+                        <a href="pages/registro.html" class="hover:text-white/90">
+                            Registro
+                        </a>
+
+                        <a href="pages/dashboard-docente.html" class="hover:text-white/90">
+                            Panel docente
+                        </a>
+
+                        <a href="pages/dashboard-estudiante.html" class="hover:text-white/90">
+                            Panel estudiante
+                        </a>
+                    </div>
+                </nav>
+            </header>
+
+            <!-- HERO -->
+            <main class="max-w-6xl mx-auto px-4 pt-10 pb-16">
+                <section class="grid lg:grid-cols-[1.15fr,1fr] gap-10 items-center">
+                    
+                    <!-- Columna texto -->
+                    <div>
+                        <p class="text-[11px] uppercase tracking-[0.25em] text-indigo-200/80 mb-3">
+                            Plataforma web de quizzes · E-learning
+                        </p>
+
+                        <h1 class="text-3xl md:text-4xl font-bold leading-snug mb-4">
+                            Gestiona evaluaciones en línea<br>
+                            y da seguimiento real al desempeño
+                        </h1>
+
+                        <p class="text-sm md:text-[15px] text-slate-200/90 mb-5 max-w-xl">
+                            QU-EAZY es una aplicación web que permite a los docentes crear quizzes,
+                            registrar intentos, ajustar calificaciones y visualizar analíticas
+                            del rendimiento de sus estudiantes, todo desde una sola interfaz.
+                        </p>
+
+                        <!-- Botones -->
+                        <div class="flex flex-wrap gap-3 mb-4">
+                            <a href="pages/dashboard-docente.html"
+                                class="px-5 py-2.5 text-xs md:text-sm font-semibold rounded-full bg-indigo-500 text-white shadow-lg shadow-indigo-500/30 hover:bg-indigo-400 active:scale-[0.98] transition">
+                                Soy docente
+                            </a>
+
+                            <a href="pages/dashboard-estudiante.html"
+                                class="px-5 py-2.5 text-xs md:text-sm font-semibold rounded-full border border-slate-500/60 text-slate-100 hover:bg-slate-800/70 hover:border-slate-300/70 active:scale-[0.98] transition">
+                                Soy estudiante
+                            </a>
+                        </div>
+
+                        <div class="flex flex-wrap gap-4 text-[11px] text-slate-300">
+                            <div class="flex items-center gap-2">
+                                <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+                                <span>Creación rápida de quizzes</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="h-2 w-2 rounded-full bg-sky-400"></span>
+                                <span>Reportes y analíticas de desempeño</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="h-2 w-2 rounded-full bg-amber-400"></span>
+                                <span>Override de notas cuando es necesario</span>
+                            </div>
+                        </div>
+
+                        <p class="mt-4 text-[11px] text-slate-400 max-w-md">
+                            Esta interfaz esta basada en el artículo 
+                            “QU-EAZY: A Web Application for Automated Quiz Management and Student Performance Tracking”.
+                            No hay lógica real ni base de datos; el propósito es mostrar el diseño de la plataforma.
+                        </p>
+                    </div>
+
+                    <!-- Columna derecha: tarjeta tipo dashboard -->
+                    <div class="flex items-center justify-center">
+                        <div class="w-full max-w-md bg-slate-900/80 border border-white/10 rounded-2xl shadow-2xl shadow-indigo-900/40 p-4 md:p-5">
+
+                            <!-- Encabezado del dashboard -->
+                            <div class="flex items-center justify-between mb-4">
+                                <div>
+                                    <p class="text-[11px] text-slate-400">Panel docente</p>
+                                    <p class="text-sm font-semibold text-slate-50">Curso: Evaluación Formativa</p>
+                                </div>
+                                <span class="px-2 py-1 text-[10px] rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                                    En vivo
+                                </span>
+                            </div>
+
+                            <!-- Métricas -->
+                            <div class="grid grid-cols-3 gap-3 mb-4 text-[11px]">
+                                <div class="rounded-xl bg-slate-800/80 border border-slate-700/70 p-3">
+                                    <p class="text-slate-400 mb-1">Quizzes</p>
+                                    <p class="text-lg font-semibold text-slate-50">8</p>
+                                    <p class="text-[10px] text-emerald-300 mt-1">+2 esta semana</p>
+                                </div>
+                                <div class="rounded-xl bg-slate-800/80 border border-slate-700/70 p-3">
+                                    <p class="text-slate-400 mb-1">Estudiantes</p>
+                                    <p class="text-lg font-semibold text-slate-50">120</p>
+                                    <p class="text-[10px] text-slate-400 mt-1">3 secciones</p>
+                                </div>
+                                <div class="rounded-xl bg-slate-800/80 border border-slate-700/70 p-3">
+                                    <p class="text-slate-400 mb-1">Promedio</p>
+                                    <p class="text-lg font-semibold text-slate-50">82%</p>
+                                    <p class="text-[10px] text-slate-400 mt-1">Últimos 30 días</p>
+                                </div>
+                            </div>
+
+                            <!-- Gráfico de barras -->
+                            <div class="mb-4">
+                                <p class="text-[11px] text-slate-300 mb-1">Distribución de calificaciones</p>
+
+                                <div class="flex items-end gap-1 h-20">
+                                    <div class="flex-1 rounded-t-md bg-emerald-500/60" style="height:35%;"></div>
+                                    <div class="flex-1 rounded-t-md bg-emerald-400/70" style="height:55%;"></div>
+                                    <div class="flex-1 rounded-t-md bg-sky-400/80" style="height:75%;"></div>
+                                    <div class="flex-1 rounded-t-md bg-amber-400/80" style="height:50%;"></div>
+                                    <div class="flex-1 rounded-t-md bg-rose-400/80" style="height:30%;"></div>
+                                </div>
+
+                                <div class="flex justify-between text-[9px] text-slate-400 mt-1">
+                                    <span>&lt;60</span><span>60-70</span><span>70-80</span><span>80-90</span><span>90-100</span>
+                                </div>
+                            </div>
+
+                            <!-- Tabla pequeña -->
+                            <div class="rounded-xl bg-slate-900/80 border border-slate-800 overflow-hidden">
+                                <div class="px-3 py-2 border-b border-slate-800 flex items-center justify-between">
+                                    <p class="text-[11px] text-slate-300">Quizzes recientes</p>
+                                    <p class="text-[10px] text-slate-500">Vista ilustrativa</p>
+                                </div>
+
+                                <div class="divide-y divide-slate-800 text-[11px]">
+                                    <div class="px-3 py-2 flex items-center justify-between">
+                                        <span>Quiz 1: Fundamentos</span>
+                                        <span class="text-emerald-300">Completado</span>
+                                    </div>
+                                    <div class="px-3 py-2 flex items-center justify-between">
+                                        <span>Quiz 2: Evaluación</span>
+                                        <span class="text-amber-300">En curso</span>
+                                    </div>
+                                    <div class="px-3 py-2 flex items-center justify-between">
+                                        <span>Quiz 3: Final</span>
+                                        <span class="text-slate-400">Programado</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </section>
+
+                <!-- Secciones informativas -->
+                <section class="grid md:grid-cols-2 gap-5 mt-4 text-[12px]">
+                    <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-5">
+                        <p class="text-[11px] uppercase text-slate-400 mb-1">Docentes</p>
+                        <p class="font-semibold text-slate-50 mb-1">Centraliza tus evaluaciones digitales</p>
+                        <p class="text-slate-300">
+                            Diseña quizzes, define intentos, aplica overrides de nota y exporta resultados.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-9Z0/70 border border-slate-800 rounded-2xl p-5">
+                        <p class="text-[11px] uppercase text-slate-400 mb-1">Estudiantes</p>
+                        <p class="font-semibold text-slate-50 mb-1">Responde quizzes desde cualquier dispositivo</p>
+                        <p class="text-slate-300">
+                            Practica y mejora con cada intento.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Link a arquitectura -->
+                <section class="mt-6 text-center text-[11px] text-slate-400">
+                    Vista académica:
+                    <a href="pages/arquitectura.html" class="text-indigo-300 hover:text-indigo-200 underline underline-offset-2">
+                        Arquitectura del sistema QU-EAZY
+                    </a>
+                </section>
+
+                <footer class="mt-6 text-center text-[11px] text-slate-500">
+                    Prototipo académico inspirado en QU-EAZY — diseño visual únicamente.
+                </footer>
+            </main>
+
+        </div>
+    </div>
+
+    <!-- Toast global de notificación (opcional, compartido con ui.js) -->
+    <div id="app-toast"
+         class="fixed bottom-4 right-4 z-50 hidden opacity-0 translate-y-3 transition-all duration-200 max-w-xs rounded-2xl bg-slate-900/95 border border-slate-700 px-4 py-3 shadow-xl shadow-black/40 text-[12px] text-slate-100">
+        <p id="app-toast-title" class="font-semibold mb-0.5">Acción simulada</p>
+        <p id="app-toast-message" class="text-slate-300"></p>
+    </div>
+
+    <!-- JS  -->
+    <script src="assets/js/ui.js"></script>
+</body>
+</html>

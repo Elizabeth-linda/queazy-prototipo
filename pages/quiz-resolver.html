@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Realizar Quiz — QU-EAZY</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body class="min-h-screen bg-slate-950 text-slate-100">
+
+    <div class="relative overflow-hidden">
+        <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,_#4f46e5_0,_#020617_55%)] opacity-90"></div>
+
+        <div class="relative z-10">
+
+            <!-- NAVBAR -->
+            <header class="border-b border-white/10 bg-slate-950/40 backdrop-blur">
+                <nav class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                        <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-indigo-500 text-white font-bold shadow-md">
+                            Q
+                        </span>
+                        <div class="leading-tight">
+                            <span class="block font-semibold text-sm md:text-base">QU-EAZY</span>
+                            <span class="block text-[11px] text-slate-300">Quiz Execution Module</span>
+                        </div>
+                    </div>
+                    <a href="dashboard-estudiante.html" class="text-[11px] text-indigo-300 hover:text-indigo-100">
+                        ← Volver al panel
+                    </a>
+                </nav>
+            </header>
+
+            <!-- CONTENIDO -->
+            <main class="max-w-3xl mx-auto px-4 py-10">
+
+                <!-- TÍTULO -->
+                <div class="mb-6">
+                    <p class="text-[11px] uppercase tracking-[0.25em] text-indigo-200/80 mb-2">
+                        Aplicación del quiz
+                    </p>
+                    <h1 class="text-2xl font-bold mb-1">Quiz 1: Fundamentos de Evaluación</h1>
+                    <p class="text-sm text-slate-300">Duración: 10 minutos · 8 preguntas</p>
+                </div>
+
+                <!-- CRONÓMETRO -->
+                <div class="mb-6 p-4 rounded-2xl bg-slate-900/70 border border-slate-800">
+                    <p class="text-[11px] text-slate-400 mb-1">Tiempo restante</p>
+                    <p id="timer" class="text-xl font-semibold text-indigo-300">10:00</p>
+                </div>
+
+                <!-- PREGUNTA 1 -->
+                <div class="mb-6 p-5 rounded-2xl bg-slate-900/80 border border-slate-800">
+                    <p class="text-sm font-semibold mb-3">1. ¿Cuál es la finalidad de la evaluación diagnóstica?</p>
+
+                    <label class="flex items-center gap-2 mb-2 text-[13px]">
+                        <input type="radio" name="p1" class="accent-indigo-500">
+                        Identificar conocimientos previos del estudiante.
+                    </label>
+                    <label class="flex items-center gap-2 mb-2 text-[13px]">
+                        <input type="radio" name="p1" class="accent-indigo-500">
+                        Asignar notas finales del curso.
+                    </label>
+                </div>
+
+                <!-- PREGUNTA 2 (V/F) -->
+                <div class="mb-6 p-5 rounded-2xl bg-slate-900/80 border border-slate-800">
+                    <p class="text-sm font-semibold mb-3">2. La evaluación formativa se aplica únicamente al final del curso.</p>
+
+                    <label class="flex items-center gap-2 mb-2 text-[13px]">
+                        <input type="radio" name="p2" class="accent-indigo-500">
+                        Verdadero
+                    </label>
+                    <label class="flex items-center gap-2 text-[13px]">
+                        <input type="radio" name="p2" class="accent-indigo-500">
+                        Falso
+                    </label>
+                </div>
+
+                <!-- BOTÓN ENVIAR -->
+                <button onclick="finishQuiz()" class="w-full mt-4 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-medium">
+                    Enviar respuestas
+                </button>
+
+            </main>
+
+        </div>
+    </div>
+
+    <!-- TOAST -->
+    <div id="toast"
+         class="fixed bottom-5 right-5 hidden bg-slate-900/90 border border-slate-700 px-4 py-3 rounded-xl text-[12px] shadow-lg">
+        Respuestas enviadas. Intento registrado.
+    </div>
+
+    <script>
+        function finishQuiz() {
+            const t = document.getElementById("toast");
+            t.classList.remove("hidden");
+            t.classList.add("opacity-100");
+            setTimeout(() => t.classList.add("hidden"), 3000);
+        }
+
+        let time = 600;
+        const timer = document.getElementById("timer");
+
+        setInterval(() => {
+            if (time <= 0) return;
+
+            time--;
+            const m = String(Math.floor(time / 60)).padStart(2, "0");
+            const s = String(time % 60).padStart(2, "0");
+            timer.textContent = `${m}:${s}`;
+        }, 1000);
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard del Estudiante - QU-EAZY</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Estilos propios del proyecto -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100">
+
+    <!-- Fondo con gradiente -->
+    <div class="relative overflow-hidden">
+        <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,_#4f46e5_0,_#020617_55%)] opacity-90"></div>
+        <div class="relative z-10">
+
+            <!-- Navbar -->
+            <header class="border-b border-white/10 bg-slate-950/40 backdrop-blur">
+                <nav class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+
+                    <!-- Logo -->
+                    <div class="flex items-center gap-2">
+                        <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-indigo-500 shadow-md shadow-indigo-500/40 text-white font-bold text-lg">
+                            Q
+                        </span>
+                        <div class="leading-tight">
+                            <span class="block font-semibold tracking-tight text-sm md:text-base">QU-EAZY</span>
+                            <span class="block text-[11px] text-slate-300">
+                                Quiz Management & Performance Tracking
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Menú -->
+                    <div class="hidden sm:flex gap-5 text-[11px] font-medium text-slate-200">
+                        <a href="../index.html" class="hover:text-white/90">Inicio</a>
+                        <a href="registro.html" class="hover:text-white/90">Registro</a>
+                        <a href="dashboard-docente.html" class="hover:text-white/90">Panel docente</a>
+                        <span class="pb-0.5 border-b border-indigo-400 text-indigo-100">Panel estudiante</span>
+                    </div>
+                </nav>
+            </header>
+
+            <!-- CONTENIDO PRINCIPAL -->
+            <main class="max-w-6xl mx-auto px-4 py-10 pb-16">
+
+                <!-- Encabezado -->
+                <section class="mb-8">
+                    <p class="text-[11px] uppercase tracking-[0.25em] text-indigo-200/80 mb-2">
+                        Interfaz visual · Vista del estudiante
+                    </p>
+
+                    <h1 class="text-2xl md:text-3xl font-bold leading-snug mb-2">
+                        Dashboard del Estudiante — Mis Quizzes y Resultados
+                    </h1>
+
+                    <p class="text-sm md:text-[15px] text-slate-200/90 max-w-3xl">
+                        Esta pantalla representa cómo un estudiante visualiza los quizzes asignados,
+                        su estado (pendiente, en curso, completado) y un resumen de su rendimiento.
+                        Es una maqueta estática, basada en la descripción del sistema QU-EAZY.
+                    </p>
+                </section>
+
+                <!-- GRID PRINCIPAL -->
+                <section class="grid lg:grid-cols-[1.2fr,1fr] gap-7 items-start">
+
+                    <!-- COLUMNA IZQUIERDA: LISTA DE QUIZZES -->
+                    <div class="space-y-6">
+
+                        <!-- Tarjeta: Próximos quizzes -->
+                        <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-5">
+                            <div class="flex items-center justify-between mb-3">
+                                <p class="text-[11px] text-slate-300 font-semibold">
+                                    Quizzes asignados
+                                </p>
+                                <span class="text-[10px] text-slate-500">Datos ilustrativos</span>
+                            </div>
+
+                            <div class="space-y-3 text-[12px]">
+
+                                <!-- Quiz 1 -->
+                                <div class="flex items-start justify-between gap-3 rounded-xl bg-slate-950/60 border border-slate-800 p-3 
+                                            hover:bg-slate-900/80 hover:border-slate-500/70 hover:shadow-lg hover:shadow-black/30 
+                                            transition-all duration-200 cursor-pointer">
+                                    <div>
+                                        <p class="font-semibold text-slate-50">
+                                            Quiz 1: Fundamentos de e-learning
+                                        </p>
+                                        <p class="text-slate-400 text-[11px]">
+                                            Curso: EDU101 · Intentos permitidos: 1
+                                        </p>
+                                        <p class="text-[11px] text-slate-500 mt-1">
+                                            Fecha límite: 12/11/2025 &nbsp;·&nbsp; Duración aproximada: 20 min
+                                        </p>
+                                    </div>
+                                    <div class="flex flex-col items-end gap-2">
+                                        <span class="inline-flex px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 text-[11px]">
+                                            Pendiente
+                                        </span>
+                                        <button
+                                            class="text-[11px] px-3 py-1 rounded-full bg-indigo-500 text-white hover:bg-indigo-400"
+                                            data-action="iniciar-quiz"
+                                            data-quiz="Quiz 1: Fundamentos de e-learning">
+                                            <a href="quiz-iniciado.html" class="hover:text-white/90">Iniciar quizzes</a>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Quiz 2 -->
+                                <div class="flex items-start justify-between gap-3 rounded-xl bg-slate-950/60 border border-slate-800 p-3 
+                                            hover:bg-slate-900/80 hover:border-slate-500/70 hover:shadow-lg hover:shadow-black/30 
+                                            transition-all duration-200 cursor-pointer">
+                                    <div>
+                                        <p class="font-semibold text-slate-50">
+                                            Quiz 2: Evaluación formativa
+                                        </p>
+                                        <p class="text-slate-400 text-[11px]">
+                                            Curso: EDU101 · Intentos permitidos: 2
+                                        </p>
+                                        <p class="text-[11px] text-slate-500 mt-1">
+                                            Fecha límite: 15/11/2025 &nbsp;·&nbsp; Duración aproximada: 25 min
+                                        </p>
+                                    </div>
+                                    <div class="flex flex-col items-end gap-2">
+                                        <span class="inline-flex px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30 text-[11px]">
+                                            En curso
+                                        </span>
+                                        <button
+                                            class="text-[11px] px-3 py-1 rounded-full border border-sky-400 text-sky-200 hover:bg-sky-500/10"
+                                            data-action="reanudar-quiz"
+                                            data-quiz="Quiz 2: Evaluación formativa">
+                                            Reanudar
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Quiz 3 -->
+                                <div class="flex items-start justify-between gap-3 rounded-xl bg-slate-950/60 border border-slate-800 p-3 
+                                            hover:bg-slate-900/80 hover:border-slate-500/70 hover:shadow-lg hover:shadow-black/30 
+                                            transition-all duration-200 cursor-pointer">
+                                    <div>
+                                        <p class="font-semibold text-slate-50">
+                                            Quiz 3: Evaluación final
+                                        </p>
+                                        <p class="text-slate-400 text-[11px]">
+                                            Curso: EDU201 · Intentos permitidos: 1
+                                        </p>
+                                        <p class="text-[11px] text-slate-500 mt-1">
+                                            Completado el: 08/11/2025
+                                        </p>
+                                    </div>
+                                    <div class="flex flex-col items-end gap-2">
+                                        <span class="inline-flex px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-[11px]">
+                                            Completado
+                                        </span>
+                                        <button
+                                            class="text-[11px] px-3 py-1 rounded-full border border-emerald-400 text-emerald-200 hover:bg-emerald-500/10"
+                                            data-action="ver-resultado"
+                                            data-quiz="Quiz 3: Evaluación final">
+                                            Ver resultado
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Nota de uso -->
+                        <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-5 text-[11px] text-slate-300">
+                            <p class="font-semibold text-slate-50 mb-1">Nota para el informe</p>
+                            <p>
+                                Esta vista del estudiante muestra, de forma estructural, cómo se organizarían los quizzes
+                                asignados, sus estados y las acciones disponibles, alineado con el objetivo de
+                                <strong>monitorear el rendimiento del estudiante</strong> descrito en el artículo.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- COLUMNA DERECHA: RESUMEN DE RENDIMIENTO -->
+                    <div class="space-y-6">
+
+                        <!-- Resumen -->
+                        <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-5">
+                            <div class="flex items-center justify-between mb-2">
+                                <p class="text-[11px] text-slate-300 font-semibold">
+                                    Mi rendimiento global
+                                </p>
+                                <span class="text-[10px] text-slate-500">Datos ilustrativos</span>
+                            </div>
+
+                            <!-- Métricas -->
+                            <div class="grid grid-cols-2 gap-3 text-[11px] mb-3">
+                                <div class="rounded-xl bg-slate-950/70 border border-slate-800 p-3">
+                                    <p class="text-slate-400 mb-1">Quizzes completados</p>
+                                    <p class="text-xl font-semibold text-slate-50">5</p>
+                                    <p class="text-[10px] text-slate-500 mt-1">Del total del curso</p>
+                                </div>
+                                <div class="rounded-xl bg-slate-950/70 border border-slate-800 p-3">
+                                    <p class="text-slate-400 mb-1">Promedio actual</p>
+                                    <p class="text-xl font-semibold text-slate-50">86%</p>
+                                    <p class="text-[10px] text-slate-500 mt-1">Promedio ponderado</p>
+                                </div>
+                            </div>
+
+                            <!-- Barra de progreso -->
+                            <div class="mt-2">
+                                <p class="text-[11px] text-slate-400 mb-1">Progreso en el curso</p>
+                                <div class="w-full bg-slate-800 rounded-full h-2 overflow-hidden">
+                                    <div class="h-2 bg-indigo-500 rounded-full" style="width: 70%;"></div>
+                                </div>
+                             
+                        </div>
+
+                        <!-- Historial resumido -->
+                        <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-5">
+                            <p class="text-[11px] text-slate-300 font-semibold mb-2">
+                                Historial reciente de quizzes
+                            </p>
+
+                            <div class="space-y-2 text-[11px]">
+                                <div class="flex items-center justify-between py-1 border-b border-slate-800/80">
+                                    <span class="text-slate-300">Quiz 3: Evaluación final</span>
+                                    <span class="text-emerald-300 font-semibold">90%</span>
+                                </div>
+                                <div class="flex items-center justify-between py-1 border-b border-slate-800/80">
+                                    <span class="text-slate-300">Quiz 2: Evaluación formativa</span>
+                                    <span class="text-amber-300 font-semibold">78%</span>
+                                </div>
+                                <div class="flex items-center justify-between py-1 border-b border-slate-800/80">
+                                    <span class="text-slate-300">Quiz 1: Fundamentos</span>
+                                    <span class="text-emerald-300 font-semibold">88%</span>
+                                </div>
+                            </div>
+
+                            <p class="text-[10px] text-slate-500 mt-3">
+                                La vista de resultados resume el desempeño del estudiante y facilita el seguimiento
+                                de su progreso, tal como enfatiza el artículo en cuanto al uso de analíticas.
+                            </p>
+                        </div>
+
+                    </div>
+                </section>
+            </main>
+
+            <footer class="pb-6 text-center text-[11px] text-slate-500">
+                Dashboard del estudiante — Prototipo visual inspirado en QU-EAZY.
+            </footer>
+        </div>
+    </div>
+
+    <!-- Toast global de notificación -->
+    <div id="app-toast"
+         class="fixed bottom-4 right-4 z-50 hidden opacity-0 translate-y-3 transition-all duration-200 max-w-xs rounded-2xl bg-slate-900/95 border border-slate-700 px-4 py-3 shadow-xl shadow-black/40 text-[12px] text-slate-100">
+        <p id="app-toast-title" class="font-semibold mb-0.5">Acción simulada</p>
+        <p id="app-toast-message" class="text-slate-300"></p>
+    </div>
+
+    <!-- JS del proyecto -->
+    <script src="../assets/js/ui.js"></script>
+</body>
+</html>

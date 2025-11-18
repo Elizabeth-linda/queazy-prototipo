@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reporte del Quiz - QU-EAZY</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100">
+
+<div class="relative overflow-hidden">
+    <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,_#4f46e5_0,_#020617_55%)] opacity-90"></div>
+
+    <div class="relative z-10">
+
+        <!-- Navbar -->
+        <header class="border-b border-white/10 bg-slate-950/40 backdrop-blur">
+            <nav class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+
+                <div class="flex items-center gap-2">
+                    <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-indigo-500 shadow-md shadow-indigo-500/40 text-white font-bold text-lg">
+                        Q
+                    </span>
+                    <div class="leading-tight">
+                        <span class="block font-semibold tracking-tight text-sm md:text-base">QU-EAZY</span>
+                        <span class="block text-[11px] text-slate-300">
+                            Quiz Management & Performance Tracking
+                        </span>
+                    </div>
+                </div>
+
+                <div class="hidden sm:flex gap-5 text-[11px] font-medium text-slate-200">
+                    <a href="../index.html" class="hover:text-white/90">Inicio</a>
+                    <a href="dashboard-docente.html" class="hover:text-white/90">Panel docente</a>
+                    <span class="pb-0.5 border-b border-indigo-400 text-indigo-100">Reporte del quiz</span>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Contenido principal -->
+        <main class="max-w-6xl mx-auto px-4 py-10 pb-16">
+
+            <!-- Encabezado -->
+            <section class="mb-8">
+                <p class="text-[11px] uppercase tracking-[0.25em] text-indigo-200/80 mb-2">
+                    Vista del docente · Reporte consolidado
+                </p>
+
+                <h1 class="text-2xl md:text-3xl font-bold leading-snug mb-2">
+                    Reporte del Quiz 3: Evaluación final
+                </h1>
+
+                <p class="text-sm md:text-[15px] text-slate-200/90 max-w-3xl">
+                    Esta pantalla representa un posible reporte final del quiz, 
+                    mostrando métricas generales, lista de estudiantes y resultados resumen.
+                    Forma parte del diseño estructural inspirado en el artículo QU-EAZY.
+                </p>
+            </section>
+
+            <!-- Resumen + acciones -->
+            <section class="grid lg:grid-cols-[1fr,0.9fr] gap-7 items-start mb-8">
+                <div class="space-y-4">
+
+                    <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-5 text-[12px]">
+                        <p class="text-[11px] text-slate-300 font-semibold mb-2">
+                            Resumen del quiz
+                        </p>
+                        <ul class="text-slate-300 space-y-1">
+                            <li><strong>Título:</strong> Quiz 3: Evaluación final</li>
+                            <li><strong>Curso:</strong> EDU201</li>
+                            <li><strong>Fecha de aplicación:</strong> 08/11/2025</li>
+                            <li><strong>Intentos registrados:</strong> 25</li>
+                            <li><strong>Promedio del grupo:</strong> 84%</li>
+                            <li><strong>Porcentaje de aprobación:</strong> 76%</li>
+                        </ul>
+                    </div>
+
+                    <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-5 text-[12px]">
+                        <p class="text-[11px] text-slate-300 font-semibold mb-2">
+                            Observaciones generales 
+            
+                        <p class="text-slate-300">
+                            El desempeño general del grupo fue satisfactorio. 
+                            La mayoría de estudiantes alcanzó notas superiores al 70%, 
+                            aunque se identifica un pequeño grupo en riesgo que podría 
+                            beneficiarse de actividades de refuerzo y retroalimentación adicional.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Acciones -->
+                <div class="space-y-4">
+                    <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-5 text-[12px]">
+                        <p class="text-[11px] text-slate-300 font-semibold mb-3">
+                            Acciones sobre el reporte
+                        </p>
+
+                        <button
+                            class="w-full mb-2 py-2 rounded-full bg-indigo-500 text-[12px] font-semibold text-white hover:bg-indigo-400 active:scale-[0.98] transition"
+                            data-action="export-report">
+                            Exportar reporte en PDF
+                        </button>
+
+                        <button
+                            class="w-full py-2 rounded-full bg-slate-800 text-[12px] font-semibold text-slate-100 hover:bg-slate-700 active:scale-[0.98] transition"
+                            data-action="send-report">
+                            Enviar reporte por correo
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tabla de resultados -->
+            <section class="rounded-2xl bg-slate-900/80 border border-slate-800 p-5">
+                <div class="flex items-center justify-between mb-2">
+                    <p class="text-[11px] text-slate-300 font-semibold">
+                        Resultados por estudiante
+                    </p>
+                </div>
+
+                <div class="overflow-x-auto">
+                    <table class="min-w-full text-left text-[11px]">
+                        <thead class="bg-slate-900">
+                            <tr class="text-slate-400">
+                                <th class="px-3 py-2 font-medium">Estudiante</th>
+                                <th class="px-3 py-2 font-medium">Nota</th>
+                                <th class="px-3 py-2 font-medium">Estado</th>
+                                <th class="px-3 py-2 font-medium">Observación</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800">
+                            <tr>
+                                <td class="px-3 py-2">Ana Torres</td>
+                                <td class="px-3 py-2">95%</td>
+                                <td class="px-3 py-2 text-emerald-300">Aprobado</td>
+                                <td class="px-3 py-2 text-slate-300">Desempeño sobresaliente</td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-2">Luis García</td>
+                                <td class="px-3 py-2">78%</td>
+                                <td class="px-3 py-2 text-emerald-300">Aprobado</td>
+                                <td class="px-3 py-2 text-slate-300">Cumple el criterio mínimo</td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-2">María López</td>
+                                <td class="px-3 py-2">62%</td>
+                                <td class="px-3 py-2 text-amber-300">Aprobado con riesgo</td>
+                                <td class="px-3 py-2 text-slate-300">Requiere seguimiento</td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-2">Carlos Vega</td>
+                                <td class="px-3 py-2">48%</td>
+                                <td class="px-3 py-2 text-rose-300">Reprobado</td>
+                                <td class="px-3 py-2 text-slate-300">Recomendar recuperación</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                      </section>
+
+        </main>
+
+        <footer class="pb-6 text-center text-[11px] text-slate-500">
+            Reporte del quiz — Prototipo visual inspirado en QU-EAZY.
+        </footer>
+
+    </div>
+</div>
+
+<!-- Toast global -->
+<div id="app-toast"
+     class="fixed bottom-4 right-4 z-50 hidden opacity-0 translate-y-3 transition-all duration-200 max-w-xs rounded-2xl bg-slate-900/95 border border-slate-700 px-4 py-3 shadow-xl shadow-black/40 text-[12px] text-slate-100">
+    <p id="app-toast-title" class="font-semibold mb-0.5">Acción simulada</p>
+    <p id="app-toast-message" class="text-slate-300"></p>
+</div>
+
+<script src="../assets/js/ui.js"></script>
+</body>
+</html>

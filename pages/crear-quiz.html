@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Crear Quiz — Simulación · QU-EAZY</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- (opcional) tus estilos globales -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100">
+
+<div class="max-w-5xl mx-auto px-4 py-10">
+    <header class="flex items-center justify-between mb-8">
+        <div>
+            <h1 class="text-2xl font-bold"> Crear quiz</h1>
+            <p class="text-sm text-slate-400">Añade preguntas abiertas, Verdadero/Falso y opción múltiple. Guardado simulado.</p>
+        </div>
+        <div class="flex items-center gap-3">
+            <a href="dashboard-docente.html" class="text-sm text-slate-300 hover:text-white">← Volver al dashboard</a>
+            <button id="save-quiz-sim" class="inline-flex items-center gap-2 rounded-full bg-emerald-500/95 hover:bg-emerald-600 px-3 py-1.5 text-[12px] font-semibold text-white shadow-sm transition">Guardar</button>
+        </div>
+    </header>
+
+    <main class="grid lg:grid-cols-2 gap-6">
+        <!-- Config -->
+        <section class="rounded-2xl bg-slate-900/80 border border-slate-800 p-6">
+            <h2 class="font-semibold mb-4">Configuración</h2>
+
+            <div class="space-y-4 text-[13px]">
+                <div>
+                    <label class="block text-slate-300 mb-1">Título</label>
+                    <input id="quiz-title-sim" type="text" placeholder="Ej: Quiz Práctico" class="w-full rounded-md border border-slate-700 bg-slate-900 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400" />
+                </div>
+
+                <div>
+                    <label class="block text-slate-300 mb-1">Curso (código)</label>
+                    <input id="quiz-course-sim" type="text" placeholder="Ej: EDU101" class="w-full rounded-md border border-slate-700 bg-slate-900 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400" />
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-slate-300 mb-1">Estado</label>
+                        <select id="quiz-status-sim" class="w-full rounded-md border border-slate-700 bg-slate-900 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400">
+                            <option value="draft">Borrador</option>
+                            <option value="active">Activo</option>
+                            <option value="closed">Cerrado</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-slate-300 mb-1">Tiempo (min)</label>
+                        <input id="quiz-time-sim" type="number" min="0" value="0" class="w-full rounded-md border border-slate-700 bg-slate-900 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400" />
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-slate-300 mb-1">Descripción (opcional)</label>
+                    <textarea id="quiz-desc-sim" rows="3" class="w-full rounded-md border border-slate-700 bg-slate-900 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400" placeholder="Breve descripción..."></textarea>
+                </div>
+            </div>
+        </section>
+
+        <!-- Preguntas -->
+        <section class="rounded-2xl bg-slate-900/80 border border-slate-800 p-6">
+            <div class="flex items-center justify-between mb-4">
+                <h2 class="font-semibold">Preguntas</h2>
+                <div class="text-sm text-slate-400">Añade y organiza</div>
+            </div>
+
+            <div id="questions-sim" class="space-y-4">
+                <!-- preguntas dinámicas -->
+            </div>
+
+            <div class="flex gap-3 mt-4">
+                <button id="add-open" class="px-3 py-1 rounded-md bg-sky-600 text-white text-sm">Añadir abierta</button>
+                <button id="add-true-sim" class="px-3 py-1 rounded-md bg-amber-500 text-white text-sm">Añadir V/F</button>
+                <button id="add-mc-sim" class="px-3 py-1 rounded-md bg-indigo-500 text-white text-sm">Añadir múltiple</button>
+            </div>
+
+            <p class="text-[12px] text-slate-400 mt-4">Guardado  — los datos se muestran en consola.</p>
+        </section>
+    </main>
+
+    <!-- Previsualización -->
+    <section class="mt-8 rounded-2xl bg-slate-900/80 border border-slate-800 p-6">
+        <h3 class="font-semibold mb-3">Previsualización</h3>
+        <div id="preview-sim" class="text-[14px] text-slate-200">No hay preguntas añadidas.</div>
+    </section>
+</div>
+
+<!-- Toast global (reutilizable) -->
+<div id="app-toast"
+     class="fixed bottom-4 right-4 z-50 hidden opacity-0 translate-y-3 transition-all duration-200 max-w-xs rounded-2xl bg-slate-900/95 border border-slate-700 px-4 py-3 shadow-xl shadow-black/40 text-[12px] text-slate-100">
+    <p id="app-toast-title" class="font-semibold mb-0.5">Acción </p>
+    <p id="app-toast-message" class="text-slate-300"></p>
+</div>
+
+<!-- Script separado -->
+<script src="../assets/js/crear-quiz.js"></script>
+</body>
+</html>

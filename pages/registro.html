@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de usuario - QU-EAZY</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind CSS por CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Estilos propios del proyecto -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100">
+
+    <!-- Fondo con gradiente -->
+    <div class="relative overflow-hidden">
+        <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,_#4f46e5_0,_#020617_55%)] opacity-90"></div>
+
+        <div class="relative z-10">
+
+            <!-- Navbar -->
+            <header class="border-b border-white/10 bg-slate-950/40 backdrop-blur">
+                <nav class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
+
+                    <!-- Logo -->
+                    <div class="flex items-center gap-2">
+                        <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-indigo-500 shadow-md shadow-indigo-500/40 text-white font-bold text-lg">
+                            Q
+                        </span>
+                        <div class="leading-tight">
+                            <span class="block font-semibold tracking-tight text-sm md:text-base">QU-EAZY</span>
+                            <span class="block text-[11px] text-slate-300">
+                                Quiz Management & Performance Tracking
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Menú -->
+                    <div class="hidden sm:flex gap-5 text-[11px] font-medium text-slate-200">
+                        <a href="../index.html" class="hover:text-white/90">Inicio</a>
+                        <span class="pb-0.5 border-b border-indigo-400 text-indigo-100">Registro</span>
+                    </div>
+                </nav>
+            </header>
+
+            <!-- Contenido principal -->
+            <main class="max-w-5xl mx-auto px-4 py-10">
+                <div class="grid lg:grid-cols-[1fr,1fr] gap-10 items-start">
+
+                    <!-- Texto explicativo -->
+                    <section>
+                        <p class="text-[11px] uppercase tracking-[0.25em] text-indigo-200/80 mb-3">
+                            Registro de usuario · Maqueta visual
+                        </p>
+
+                        <h1 class="text-2xl md:text-3xl font-bold leading-snug mb-3">
+                            Crea tu cuenta en QU-EAZY
+                        </h1>
+
+                        <p class="text-sm md:text-[15px] text-slate-200/90 mb-4 max-w-lg">
+                            Esta pantalla replica la sección de registro descrita en el artículo QU-EAZY.
+                        </p>
+
+                        <p class="text-[12px] text-slate-300 mb-2">
+                            En un sistema real este formulario enviaría datos a un backend.
+                        </p>
+
+                        <p class="text-[11px] text-slate-400">
+                            Este prototipo solo muestra el diseño y validaciones visuales.
+                        </p>
+                    </section>
+
+                    <!-- Formulario -->
+                    <section>
+                        <div class="bg-slate-900/80 border border-slate-800 rounded-2xl shadow-2xl shadow-indigo-900/40 p-6 md:p-7">
+                            <h2 class="text-sm font-semibold text-slate-50 mb-4">
+                                Formulario de registro
+                            </h2>
+
+                            <form id="registroForm" class="space-y-4 text-[13px]" novalidate>
+
+                                <!-- Nombre -->
+                                <div>
+                                    <label class="block text-slate-200 mb-1">Nombre completo</label>
+                                    <input id="nombre" type="text" placeholder="Ej. María López"
+                                        required
+                                        class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-slate-100
+                                               focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                    <p id="error-nombre" class="hidden text-[11px] mt-1"></p>
+                                </div>
+
+                                <!-- Correo -->
+                                <div>
+                                    <label class="block text-slate-200 mb-1">Correo institucional</label>
+                                    <input id="correo" type="email" placeholder="usuario@institucion.edu"
+                                        required
+                                        class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-slate-100
+                                               focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                    <p id="error-correo" class="hidden text-[11px] mt-1"></p>
+                                </div>
+
+                                <!-- Rol -->
+                                <div>
+                                    <label class="block text-slate-200 mb-1">Rol en el sistema</label>
+                                    <select id="rol" required
+                                        class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-slate-100
+                                               focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                        <option value="" disabled selected>Seleccione un rol</option>
+                                        <option>Docente</option>
+                                        <option>Estudiante</option>
+                                    </select>
+                                    <p id="error-rol" class="hidden text-[11px] mt-1"></p>
+                                </div>
+
+                                <!-- Programa -->
+                                <div>
+                                    <label class="block text-slate-200 mb-1">Programa / curso (opcional)</label>
+                                    <input id="programa" type="text" placeholder="Ej. Ingeniería de Software"
+                                        class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-slate-100
+                                               focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                </div>
+
+                                <!-- Contraseñas -->
+                                <div class="grid sm:grid-cols-2 gap-3">
+                                    
+                                    <div>
+                                        <label class="block text-slate-200 mb-1">Contraseña</label>
+                                        <input id="pass1" type="password" required minlength="6"
+                                            class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-slate-100
+                                                   focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                        <p id="error-pass1" class="hidden text-[11px] mt-1"></p>
+                                    </div>
+
+                                    <div>
+                                        <label class="block text-slate-200 mb-1">Confirmar contraseña</label>
+                                        <input id="pass2" type="password" required minlength="6"
+                                            class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-slate-100
+                                                   focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                        <p id="error-pass2" class="hidden text-[11px] mt-1"></p>
+                                    </div>
+                                </div>
+
+                                <!-- Botón -->
+                                <button type="submit"
+                                    class="w-full py-2.5 rounded-full bg-indigo-500 text-sm font-semibold text-white
+                                           shadow-lg shadow-indigo-500/30 hover:bg-indigo-400 active:scale-[0.98] transition">
+                                    Crear cuenta 
+                                </button>
+
+                                <p class="text-[10px] text-slate-500 mt-2 text-center">
+                                    Validaciones activas. No se envían datos reales.
+                                </p>
+
+                            </form>
+                        </div>
+                    </section>
+                </div>
+            </main>
+
+            <footer class="pb-6 text-center text-[11px] text-slate-500">
+                Registro basado en QU-EAZY — Maqueta visual.
+            </footer>
+        </div>
+    </div>
+
+    <!-- Toast global -->
+    <div id="app-toast"
+         class="fixed bottom-4 right-4 z-50 hidden opacity-0 translate-y-3 transition-all duration-200 max-w-xs rounded-2xl bg-slate-900/95 border border-slate-700 px-4 py-3 shadow-xl shadow-black/40 text-[12px] text-slate-100">
+        <p id="app-toast-title" class="font-semibold mb-0.5">Acción simulada</p>
+        <p id="app-toast-message" class="text-slate-300"></p>
+    </div>
+
+    <!-- JS -->
+    <script src="../assets/js/ui.js"></script>
+    <script src="../assets/js/validaciones-registro.js"></script>
+
+</body>
+</html>
