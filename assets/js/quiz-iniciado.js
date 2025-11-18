@@ -121,7 +121,7 @@
     statusEl.textContent = 'Finalizado';
     // opcional: podrías recolectar respuestas aquí
     alert('Quiz finalizado. Redirigiendo al dashboard.');
-    location.href = 'dashboard-docente.html?created=1';
+    location.href = 'dashboard-estudiante.html?created=1';
   }
 
   // --- Event bindings (seguras) ---
